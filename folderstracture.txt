@@ -1,0 +1,5 @@
+sp1d3r-x-convo-loader/
+├── sp1d3r-x-convo-loader.js     # Main tool (Node.js)
+├── README.md                    # Documentation
+├── package.json                 # Dependencies
+└── messages.txt                 # Sample payload
